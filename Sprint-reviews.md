@@ -1,6 +1,7 @@
 # Sprint ending 01/08/2026
 
+- F-prime contact (Thomas)
+- Documentation generation trade study and design conclusion (Josh)
+- Documentation generator, first iteration (Josh)
 
 
-- F-prime contact 
-- Documentation generation trade study and design conclusion
