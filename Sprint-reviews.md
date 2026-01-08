@@ -1,4 +1,4 @@
-# Sprint ending 01/08/2026
+# Sprint ending 01/08/2026, 
 
 - F-prime contact (Thomas)
 - Documentation generation trade study and design conclusion (Josh)
