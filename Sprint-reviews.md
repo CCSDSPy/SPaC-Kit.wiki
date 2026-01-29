@@ -5,6 +5,7 @@
 - Documentation generator, second iteration (Josh)
 - New doc related fields in CCSDSpy (Daniel, Josh)
 - Zenodo automated (Josh)
+- Communication Framework https://github.com/CCSDSPy/SPaC-Kit/issues/42 (Thomas)
 
 Questions:
 - CCSDS header ?
