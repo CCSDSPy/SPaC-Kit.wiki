@@ -4,6 +4,7 @@
 
 - Still working on CI consolidation
 - Bug fix on packaet discovery for parser/autodoc
+- Plan for next [project increment/milestone](https://github.com/orgs/CCSDSPy/projects/1/views/4)
 
 Project funding can run until 06/15
 
