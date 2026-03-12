@@ -1,3 +1,13 @@
+# Sprint ending 03/12/2026
+
+[github status](https://github.com/orgs/CCSDSPy/projects/1/views/1?filterQuery=iteration%3A%40previous)
+
+- Still working on CI consolidation
+- Bug fix on packaet discovery for parser/autodoc
+
+Project funding can run until 06/15
+
+
 # Sprint ending 01/29/2026
 
 [github status](https://github.com/orgs/CCSDSPy/projects/1/views/1?filterQuery=iteration_older%3A%40previous)
