@@ -1,3 +1,18 @@
+# Sprint ending 04/23/2026
+
+Show latest version of the documentation locally
+
+Will be published when spac-kit and europa-clipper have stable dependencies on ccsdspy
+
+Status on encode branch, see https://github.com/CCSDSPy/SPaC-Kit/issues/58#issuecomment-4245015183
+
+User scenario for simulated packets:
+
+# spac-ls --> returns list of packet definition available
+# spac_generate {packet definition} -n {number_of_packets} --> generate packet data randomly
+
+
+
 # Sprint ending 03/12/2026
 
 [github status](https://github.com/orgs/CCSDSPy/projects/1/views/1?filterQuery=iteration%3A%40previous)
