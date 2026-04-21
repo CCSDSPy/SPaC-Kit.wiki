@@ -8,8 +8,10 @@ Status on encode branch, see https://github.com/CCSDSPy/SPaC-Kit/issues/58#issue
 
 User scenario for simulated packets:
 
-`> spac-ls --> returns list of packet definition available`
-`> spac_generate {packet definition} -n {number_of_packets} --> generate packet data randomly`
+```
+> spac-ls --> returns list of packet definition available`
+> spac_generate {packet definition} -n {number_of_packets} --> generate packet data randomly
+```
 
 
 
