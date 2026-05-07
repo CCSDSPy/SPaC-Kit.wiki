@@ -3,9 +3,10 @@
 Auto-generated Documentation review
 
 Simulated dataset generator:
-    - plan
-    - spac-ls demo
-    - encode packet PR review
+
+* plan
+* spac-ls demo
+* encode packet PR review
 
  
 
