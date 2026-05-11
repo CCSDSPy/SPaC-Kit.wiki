@@ -8,6 +8,15 @@ Simulated dataset generator:
 * spac-ls demo
 * encode packet PR review
 
+Review of the roadmap:
+* the project is on track with 1 month left for development in the project 
+* 2 remaining funded tasks are not scheduled yet though:
+   - integrate another mission besides Europa-Clipper in the framework, action: after the developer guides is updated and validated, Thomas can reach out to developers who have open-source packet definitions for a mission and they/we could migrate them in the Spac-Kit framework for demo.
+   - outreach in workshops and conferences:
+       - Daniel can introduce the Spac-Kit framework in one of the bi-weekly "python and heliophysics" workshops
+       - The conference Space Software could be used https://www.spacesoftwaresummit.com/home
+
+
  
 
 # Sprint ending 04/23/2026
