@@ -1,3 +1,13 @@
+# Sprint ending 05/21/2026
+Demo the data sample generation tool (Josh)
+
+
+Next sprint planning, options:
+- make everything look very good and complete. Release a version.
+- improve existing features
+- start gateway to XTCE and F-Prime
+- implement for other missions
+
 # Sprint ending 05/07/2026
 
 Auto-generated Documentation review
