@@ -1,10 +1,12 @@
 # Sprint ending 05/21/2026
 Demo the data sample generation tool (Josh):
-    - need to see how to manage the arrays especially when array shape is "expand"
-    - sclk could be randomized in a range, or have increasing values starting from current time...
-    - users would define their own data generators for the simulated packets so that the data is realistic.
 
-Review of the closed tickets this sprint
+*     - need to see how to manage the arrays especially when array shape is "expand"
+*     - sclk could be randomized in a range, or have increasing values starting from current time...
+*     - users would define their own data generators for the simulated packets so that the data is realistic.
+
+Review of the closed tickets this sprint:
+* plugin template progresses --> need to be explicit in spac-kit that the tools can be used without complying with the template. Espcially doc generation.
 
 Next sprint planning, options:
 - make everything look very good and complete. Release a version.
