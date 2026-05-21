@@ -1,6 +1,7 @@
 # Sprint ending 05/21/2026
 Demo the data sample generation tool (Josh)
 
+Review of the closed tickets this sprint
 
 Next sprint planning, options:
 - make everything look very good and complete. Release a version.
