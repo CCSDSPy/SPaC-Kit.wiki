@@ -9,10 +9,19 @@ Review of the closed tickets this sprint:
 * plugin template progresses --> need to be explicit in spac-kit that the tools can be used without complying with the template. Espcially doc generation.
 
 Next sprint planning, options:
-- make everything look very good and complete. Release a version.
+- make everything look very good and complete.
+   - Release a version.
+   - Add a documentation in CCSDSpy pages on documentation generation.
+- enable users to generate their own data randomizer, analysis
+
+
+- implement for other missions:
+    - SWOT (Earth Observation)
+    - Find out if someone in CCSDSpy community wants to try spac-kit
+
 - improve existing features
 - start gateway to XTCE and F-Prime
-- implement for other missions
+    
 
 # Sprint ending 05/07/2026
 
