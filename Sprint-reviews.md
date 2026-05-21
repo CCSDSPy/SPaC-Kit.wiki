@@ -11,7 +11,7 @@ Review of the closed tickets this sprint:
 Next sprint planning, options:
 - make everything look very good and complete.
    - Release a version.
-   - Add a documentation in CCSDSpy pages on documentation generation.
+   - Add a documentation in CCSDSpy pages on documentation generation. Provide a link to the europa-clipper documentation online as an example.
 - enable users to generate their own data randomizer, analysis
 
 
