@@ -1,3 +1,17 @@
+# Sprint ending 06/04/2026
+
+Demos:
+* Documentation update:
+    * documentation on ccsdspy github.io pages
+    * europa-clipper plugin documentation update
+    * spac-kit readme update
+    * template update
+* SWOT integration
+
+
+
+
+
 # Sprint ending 05/21/2026
 Demo the data sample generation tool (Josh):
 
