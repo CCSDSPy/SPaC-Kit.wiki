@@ -8,6 +8,18 @@ Demos:
     * template update
 * SWOT integration
 
+Remaining actions:
+* Extract the documentation of SPAc-kit in their own web pages (Add-on to CCSDSpy, scipy/numpy, flask/django)
+* Heliophysics Python Community 06/29
+* JPL Section 242 presentation
+* Conference in Boulder October
+* Report to be written for JPL and NASA HQ
+
+
+
+
+
+
 
 
 
