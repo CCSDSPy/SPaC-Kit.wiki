@@ -1,3 +1,13 @@
+# Sprint ending 06/11/2026
+* ccsdspy release done, Josh blocked on spac-kit release, Thomas will unblock with authorization
+* SWOT blocked because questions on the packet description, and github action not accessible in the JPL github --> asked questions to the SWOT Point of Contact and asked if we can host the swot plugin where the github actions can be used.
+* Extract the documentation of SPAc-kit in their own web pages (Add-on to CCSDSpy, scipy/numpy, flask/django): Done except the scipy/numpy comparison
+* Heliophysics Python Community 06/29: Ready
+* JPL Section 242 presentation: TODO
+* Conference in Denver October: need to find other opportunities because call for abstract is closed in this conference.
+* Report to be written for JPL and NASA HQ
+
+
 # Sprint ending 06/04/2026
 
 Demos:
